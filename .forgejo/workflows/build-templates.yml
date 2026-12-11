@@ -10,7 +10,7 @@ jobs:
     name: Build Proxmox templates
     runs-on: podman-nix
     container:
-      image: forge.macopla.com/homelab/packer/packer-ci:latest@sha256:5770fadfbbf145b5d61956331229076c166968a846e939aeccea1a49336adb06
+      image: forge.macopla.com/homelab/packer/packer-ci:latest@sha256:5c16473079db3cd819d6300497996c0316581f1ae51d6719865ae11376083d8e
       credentials:
         username: ci-bot
         password: ${{ secrets.CI_PACKER_PULL_TOKEN }}
