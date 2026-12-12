@@ -9,7 +9,7 @@ jobs:
     name: Pre-commit
     runs-on: podman-nix
     container:
-      image: forge.macopla.com/homelab/packer/packer-ci:latest@sha256:5c16473079db3cd819d6300497996c0316581f1ae51d6719865ae11376083d8e
+      image: forge.macopla.com/homelab/packer/packer-ci:latest@sha256:1b0ada2abbe888183fedbfd109409921336300e822f8e6de426fc31f66e8dc00
       credentials:
         username: ci-bot
         password: ${{ secrets.CI_PACKER_PULL_TOKEN }}
